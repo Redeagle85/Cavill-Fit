@@ -1,0 +1,1 @@
+Pubblica i quattro file index.html, manifest.json, sw.js e icon.png nella radice di un repository pubblico GitHub. Settings > Pages > Deploy from a branch > main > / (root) > Save. Apri il link HTTPS pubblicato in Safari su iPhone, Condividi > Aggiungi alla schermata Home. Non serve modalità sviluppatore. I dati sono locali. Il piano è una bozza da validare clinicamente.
