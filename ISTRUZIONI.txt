@@ -1,1 +1,2 @@
-Aggiornamento 1.3: carica i file nella radice del repository esistente e conferma Commit changes. Attendi il deploy Pages. Apri il sito online, aggiorna e riapri la PWA. Verifica la scritta 1.3. Non cancellare i dati del sito: i progressi sono locali. Prima di aggiornare puoi esportarli dalla pagina Progressi.
+Cavill Fit 1.4
+Estrai lo ZIP e carica i cinque file nella radice del repository GitHub esistente. Commit changes, attendi GitHub Pages e riapri il sito. Verifica la versione 1.4. Non cancellare i dati del sito. Prima di aggiornare puoi esportare i dati dalla sezione Progressi.
