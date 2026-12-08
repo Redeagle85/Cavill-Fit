@@ -1,2 +1,2 @@
-Cavill Fit 1.4
-Estrai lo ZIP e carica i cinque file nella radice del repository GitHub esistente. Commit changes, attendi GitHub Pages e riapri il sito. Verifica la versione 1.4. Non cancellare i dati del sito. Prima di aggiornare puoi esportare i dati dalla sezione Progressi.
+Cavill Fit 1.5
+Estrai lo ZIP e carica i cinque file nella radice del repository GitHub esistente. Commit changes, attendi GitHub Pages e riapri il sito. Verifica la versione 1.5. Non cancellare i dati del sito. Prima di aggiornare puoi esportare i dati dalla sezione Progressi.
